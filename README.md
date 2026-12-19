@@ -76,7 +76,6 @@ Configure `server/.env` with your own values:
 ```env
 PORT=3000
 MONGO_URL=your_mongodb_connection_string
-JWT_SECRET=your_secure_random_secret
 JWT_EXPIRES_IN=1d
 ```
 
@@ -160,9 +159,7 @@ npm run dev
 
 ## Security Notes
 
-- Never commit database credentials or JWT secrets.
-- Use a strong, randomly generated `JWT_SECRET` in production.
-- Rotate secrets if they are accidentally exposed.
+- Never commit credentials or environment-specific configuration.
 - Use HTTPS and appropriate database network restrictions in deployed environments.
 
 ## Contributing
